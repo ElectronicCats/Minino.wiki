@@ -3,6 +3,7 @@
 </p>
 
 * [**Minino**](https://github.com/ElectronicCats/Minino/wiki)
+  * [Features](https://github.com/ElectronicCats/Minino/wiki#features) 
   * [Technical Specifications](https://github.com/ElectronicCats/Minino/wiki#technical-specifications)
   * [Downloadable resources](https://github.com/ElectronicCats/Minino/wiki#downloadable-resources)
 
