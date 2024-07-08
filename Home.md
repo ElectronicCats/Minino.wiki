@@ -7,6 +7,8 @@
  </a>
 </p>
 
+## Features
+<!-- Que procesador tiene? Cuantos pines tiene? Para que se pueden usar esos pines? Que tipo de coneccion tiene? Puede alimentarse de alguna otra forma? Tiene botones? Para qué son? Hay alguna tecnología en especial con la que pueda trabajar? De forma breve, qué es (redirigir a documentación más extensa)? Es compatible con alguna plataforma o programación en específico? (Hacerlo en lista o tabla) Hay alguna función especial extra que tenga? (Como lo es: alguna parte removible, intercambiable, como es beneficioso eso para el usuario? etc.) -->
 
 ## Technical Specifications
 
