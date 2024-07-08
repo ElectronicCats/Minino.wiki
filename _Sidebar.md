@@ -1,0 +1,15 @@
+<p align="center">
+ <img src="https://github.com/ElectronicCats/Minino/assets/107638696/92ab52b8-4a84-4863-a08e-f6666fc1476d" width=80%>
+</p>
+
+* [**Minino**](https://github.com/ElectronicCats/Minino/wiki/0.-Minino) 
+
+* [**Understanding Minino**](https://github.com/ElectronicCats/Minino/wiki/1.-Understanding-Minino)
+  * [ESP32-C6](https://github.com/ElectronicCats/Minino/wiki/1.-Understanding-Minino#esp32-c6) 
+  * [GPS](https://github.com/ElectronicCats/Minino/wiki/1.-Understanding-Minino#gps)
+
+* [**Get Started**](https://github.com/ElectronicCats/Minino/wiki/2.-Get-Started) 
+
+* [**Examples**](https://github.com/ElectronicCats/Minino/wiki/4.-Examples) 
+
+* [**FAQs**](https://github.com/ElectronicCats/Minino/wiki/5.-FAQs)
