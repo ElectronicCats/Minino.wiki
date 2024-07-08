@@ -1,5 +1,3 @@
-# Minino
-
 <p align=center>
  <img src="https://github.com/ElectronicCats/Minino/assets/107638696/f1e258b6-6168-46b6-b78f-b8b509045517" width=35%>
  <a href="https://electroniccats.com/store/minino/">
@@ -8,16 +6,10 @@
 </p>
 
 
-
-
-
-
 ## Technical Specifications
-
 
 >[!IMPORTANT]
 > The microcontroller on this board runs at 3.3V, which means that you must never apply more than 3.3V to its Digital and Analog pins.
-
 
 <table><thead>
   <tr>
@@ -115,15 +107,10 @@
   </tr>
 </tbody></table>
 
-
 ## Downloadable resources
-
 
 <table><thead>
   <tr>
-    <td><a href="https://example.com/">Schematics</a></td>
-    <td><a href="https://github.com/ElectronicCats/Minino/tree/main/hardware">CAD Files</a></td>
-    <td><a href="https://example.com/">Case STL</a></td>
-    <td><a href="https://example.com/">Data Sheet</a></td>
+    <td><a href="https://github.com/ElectronicCats/Minino/tree/main/hardware"><b>CAD Files</b></a></td>
   </tr></thead>
 </table>
