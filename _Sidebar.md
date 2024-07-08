@@ -2,7 +2,9 @@
  <img src="https://github.com/ElectronicCats/Minino/assets/107638696/92ab52b8-4a84-4863-a08e-f6666fc1476d" width=80%>
 </p>
 
-* [**Minino**](https://github.com/ElectronicCats/Minino/wiki) 
+* [**Minino**](https://github.com/ElectronicCats/Minino/wiki)
+  * [Technical Specifications](https://github.com/ElectronicCats/Minino/wiki#technical-specifications)
+  * [Downloadable resources](https://github.com/ElectronicCats/Minino/wiki#downloadable-resources)
 
 * [**Understanding Minino**](https://github.com/ElectronicCats/Minino/wiki/1.-Understanding-Minino)
   * [ESP32-C6](https://github.com/ElectronicCats/Minino/wiki/1.-Understanding-Minino#esp32-c6) 
