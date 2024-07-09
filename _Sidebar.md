@@ -8,10 +8,12 @@
   * [Downloadable resources](https://github.com/ElectronicCats/Minino/wiki#downloadable-resources)
 
 * [**Understanding Minino**](https://github.com/ElectronicCats/Minino/wiki/1.-Understanding-Minino)
-  * [ESP32-C6](https://github.com/ElectronicCats/Minino/wiki/1.-Understanding-Minino#esp32-c6) 
-  * [GPS](https://github.com/ElectronicCats/Minino/wiki/1.-Understanding-Minino#gps)
   * [Minino Overview](https://github.com/ElectronicCats/Minino/wiki/1.-Understanding-Minino#minino-overview)
     * [Turning ON Minino](https://github.com/ElectronicCats/Minino/wiki/1.-Understanding-Minino#turning-on-minino)
+    * [Bootloader mode](https://github.com/ElectronicCats/Minino/wiki/1.-Understanding-Minino#bootloader-mode)
+  * [ESP32-C6](https://github.com/ElectronicCats/Minino/wiki/1.-Understanding-Minino#esp32-c6) 
+  * [GPS](https://github.com/ElectronicCats/Minino/wiki/1.-Understanding-Minino#gps)
+  
 
 * [**Get Started**](https://github.com/ElectronicCats/Minino/wiki/2.-Get-Started) 
 
