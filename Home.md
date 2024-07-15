@@ -35,7 +35,7 @@ Minino has a preloaded firmware that includes the features described in this wik
     <td colspan="4"><b>Microcontroller</b></td>
   </tr>
   <tr>
-    <td colspan="4">RP2040</td>
+    <td colspan="4"><a href="https://www.espressif.com/sites/default/files/documentation/esp32-c6_datasheet_en.pdf">ESP32-C6</td>
   </tr>
   <tr>
     <td colspan="4"><b>USB connector</b></td>
@@ -55,7 +55,7 @@ Minino has a preloaded firmware that includes the features described in this wik
   </tr>
   <tr>
     <td>WiFi</td>
-    <td colspan="3"><a href="https://www.espressif.com/sites/default/files/documentation/esp32-c6_datasheet_en.pdf">ESP32-C6-WROOM-1 ESPRESSIF module</td>
+    <td colspan="3">ESP32-C6-WROOM-1 ESPRESSIF module</td>
   </tr>
   <tr>
     <td>GPS</td>
