@@ -1,14 +1,21 @@
 # Minino
 
 <p align=center>
- <img src="https://github.com/ElectronicCats/Minino/assets/107638696/f1e258b6-6168-46b6-b78f-b8b509045517" width=35%>
+ <img src="https://github.com/user-attachments/assets/f597328a-57e5-4300-844b-2e572461b32b" height=500 />
+ <img src="https://github.com/ElectronicCats/Minino/assets/107638696/f1e258b6-6168-46b6-b78f-b8b509045517" height=500 />
  <a href="https://electroniccats.com/store/minino/">
   <img src="https://github.com/ElectronicCats/flipper-shields/assets/44976441/0c617467-052b-4ab1-a3b9-ba36e1f55a91" width="200" height="104" />
  </a>
 </p>
 
 ## Features
-<!-- Que procesador tiene? Cuantos pines tiene? Para que se pueden usar esos pines? Que tipo de coneccion tiene? Puede alimentarse de alguna otra forma? Tiene botones? Para qué son? Hay alguna tecnología en especial con la que pueda trabajar? De forma breve, qué es (redirigir a documentación más extensa)? Es compatible con alguna plataforma o programación en específico? (Hacerlo en lista o tabla) Hay alguna función especial extra que tenga? (Como lo es: alguna parte removible, intercambiable, como es beneficioso eso para el usuario? etc.) -->
+Minino features different modules that can take advantage of them to perform security analysis and audit workflows. Additionally, you can use their I2C, UART and digital pins to retrieve data from any other external modules. 
+
+Minino outstanding tool where you can visualize and navigate through the menus with the buttons on the board, adding to this Minino is portable and no need to be connected trough USB to work (powered by 3xAAA batteries).
+
+Minino's features utilize the ESP32's and the GPS module's (ATGM336H) capabilities for network security testing to identify and address vulnerabilities, especially on Wi-Fi networks.
+
+Minino has a preloaded firmware that includes the features described in this wiki. However, you can build your own firmware using the [ESP-IDF](https://docs.espressif.com/projects/esp-idf/en/latest/esp32/get-started/index.html) framework or [Arduino](https://www.arduino.cc/en/software). However, we will focus on the ESP-IDF framework in this guide.
 
 ## Technical Specifications
 
@@ -48,11 +55,11 @@
   </tr>
   <tr>
     <td>WiFi</td>
-    <td colspan="3">ESP32-C6-WROOM-1 ESPRESSIF module</td>
+    <td colspan="3"><a href="https://www.espressif.com/sites/default/files/documentation/esp32-c6_datasheet_en.pdf">ESP32-C6-WROOM-1 ESPRESSIF module</td>
   </tr>
   <tr>
     <td>GPS</td>
-    <td colspan="3">ATGM336H Zhongkewei module</td>
+    <td colspan="3"><a href="https://wmsc.lcsc.com/wmsc/upload/file/pdf/v2/lcsc/1810261521_ZHONGKEWEI-ATGM336H-5N31_C90770.pdf">ATGM336H Zhongkewei module</td>
   </tr>
   <tr>
     <td colspan="4"><b>Communication</b></td>
@@ -81,18 +88,10 @@
   </tr>
   <tr>
     <td>Main Processor</td>
-    <td colspan="3">RP2040 133 MHz</td>
-  </tr>
-  <tr>
-    <td>WiFi/Bluetooth Processor</td>
     <td colspan="3">ESP32-C6 up to 160 MHz</td>
   </tr>
   <tr>
     <td colspan="4"><b><b>Memory</b></b></td>
-  </tr>
-  <tr>
-    <td>RP2040</td>
-    <td colspan="3">264KB SRAM</td>
   </tr>
   <tr>
     <td>ESP32-C6</td>
