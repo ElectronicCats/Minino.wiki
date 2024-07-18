@@ -16,7 +16,14 @@
   
 
 * [**Get Started**](https://github.com/ElectronicCats/Minino/wiki/2.-Get-Started) 
+  * [How to update Minino firmware](https://github.com/ElectronicCats/Minino/wiki/2.-Get-Started#how-to-update-minino-firmware)
+    * [Manual Update](https://github.com/ElectronicCats/Minino/wiki/2.-Get-Started#manual-update)
 
 * [**Examples**](https://github.com/ElectronicCats/Minino/wiki/4.-Examples) 
+  * [Wi-Fi](https://github.com/ElectronicCats/Minino/wiki/4.-Examples#wi-fi)
+  * [Bluetooth](https://github.com/ElectronicCats/Minino/wiki/4.-Examples#bluetooth)
+  * [Zigbee](https://github.com/ElectronicCats/Minino/wiki/4.-Examples#zigbee)
+  * [Matter](https://github.com/ElectronicCats/Minino/wiki/4.-Examples#matter)
+  * [GPS](https://github.com/ElectronicCats/Minino/wiki/4.-Examples#gps)
 
 * [**FAQs**](https://github.com/ElectronicCats/Minino/wiki/5.-FAQs)
