@@ -27,3 +27,4 @@
   * [GPS](https://github.com/ElectronicCats/Minino/wiki/4.-Examples#gps)
 
 * [**FAQs**](https://github.com/ElectronicCats/Minino/wiki/5.-FAQs)
+  * [Minino is not turning ON](https://github.com/ElectronicCats/Minino/wiki/5.-FAQs#minino-is-not-turning-on)
