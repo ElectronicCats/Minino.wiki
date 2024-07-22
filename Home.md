@@ -9,15 +9,15 @@
 </p>
 
 ## Features
-Minino features different modules that can take advantage of them to perform security analysis and audit workflows. Additionally, you can use their I2C, UART and digital pins to retrieve data from any other external modules. 
+Minino features different modules that can take advantage of them to perform security analysis and audit workflows. Additionally, you can use their I2C, UART, and digital pins to retrieve data from any other external modules. 
 
-Minino outstanding tool where you can visualize and navigate through the menus with the buttons on the board, adding to this Minino is portable and no need to be connected trough USB to work (powered by 3xAAA batteries).
+Minino is an outstanding tool where you can visualize and navigate through the menus with the buttons on the board. Additionally, Minino is portable and there is no need to be connected through USB to work (can be powered by 3xAAA batteries).
 
 Minino's features utilize the ESP32's and the GPS module's (ATGM336H) capabilities for network security testing to identify and address vulnerabilities, especially on Wi-Fi networks.
 
 Minino has a preloaded firmware that includes the features described in this wiki. However, you can build your own firmware using the [ESP-IDF](https://docs.espressif.com/projects/esp-idf/en/latest/esp32/get-started/index.html) framework or [Arduino](https://www.arduino.cc/en/software). However, we will focus on the ESP-IDF framework in this guide.
 
-Compatible with [**PyCatSniffer**](https://github.com/ElectronicCats/CatSniffer/wiki/06.-Supported-Software#pycatsniffer-tool) of CatSniffer and Wireshark, reading the sniffed data is easier than ever.
+Compatible with CatSniffer's [**PyCatSniffer**](https://github.com/ElectronicCats/CatSniffer/wiki/06.-Supported-Software#pycatsniffer-tool) and Wireshark, reading the sniffed data is easier than ever.
 
 ## Technical Specifications
 
