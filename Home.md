@@ -3,7 +3,9 @@
 <p align=center>
  <img src="https://github.com/user-attachments/assets/f597328a-57e5-4300-844b-2e572461b32b" height=500 />
  <img src="https://github.com/ElectronicCats/Minino/assets/107638696/f1e258b6-6168-46b6-b78f-b8b509045517" height=500 />
- <a href="https://electroniccats.com/store/minino/">
+</p>
+<p align=center>
+<a href="https://electroniccats.com/store/minino/">
   <img src="https://github.com/ElectronicCats/flipper-shields/assets/44976441/0c617467-052b-4ab1-a3b9-ba36e1f55a91" width="200" height="104" />
  </a>
 </p>
