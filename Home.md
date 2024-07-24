@@ -1,7 +1,7 @@
 # Minino
 
 <p align=center>
- <img src="https://github.com/user-attachments/assets/f597328a-57e5-4300-844b-2e572461b32b" height=500 />
+ <img src="https://github.com/user-attachments/assets/049caf8c-1e4d-4de4-8b5d-de10071ec907" height=500 />
  <img src="https://github.com/ElectronicCats/Minino/assets/107638696/f1e258b6-6168-46b6-b78f-b8b509045517" height=500 />
 </p>
 <p align=center>
