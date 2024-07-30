@@ -17,7 +17,7 @@ Minino is an outstanding tool where you can visualize and navigate through the m
 
 Minino's features utilize the ESP32's and the GPS module's (ATGM336H) capabilities for network security testing to identify and address vulnerabilities, especially on Wi-Fi networks.
 
-Minino has a preloaded firmware that includes the features described in this wiki. However, you can build your own firmware using the [ESP-IDF](https://docs.espressif.com/projects/esp-idf/en/latest/esp32/get-started/index.html) framework or [Arduino](https://www.arduino.cc/en/software). However, we will focus on the ESP-IDF framework in this guide.
+Minino has a preloaded firmware that includes the features described in this wiki. However, you can build your own firmware using the [ESP-IDF](https://docs.espressif.com/projects/esp-idf/en/latest/esp32/get-started/index.html) framework.
 
 Compatible with CatSniffer's [**PyCatSniffer**](https://github.com/ElectronicCats/CatSniffer/wiki/06.-Supported-Software#pycatsniffer-tool) and Wireshark, reading the sniffed data is easier than ever.
 
