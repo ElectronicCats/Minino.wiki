@@ -16,7 +16,8 @@
   
 # [**Get Started**](https://github.com/ElectronicCats/Minino/wiki/2.-Get-Started) 
   * [How to update Minino firmware](https://github.com/ElectronicCats/Minino/wiki/2.-Get-Started#how-to-update-minino-firmware)
-    * [Manual Update](https://github.com/ElectronicCats/Minino/wiki/2.-Get-Started#manual-update)
+    * [Manual update](https://github.com/ElectronicCats/Minino/wiki/2.-Get-Started#manual-update)
+    * [Over The Air (OTA) update](https://github.com/ElectronicCats/Minino/wiki/2.-Get-Started#over-the-air-ota-update)
 
 # [**Examples**](https://github.com/ElectronicCats/Minino/wiki/4.-Examples) 
   * [Wi-Fi](https://github.com/ElectronicCats/Minino/wiki/4.-Examples#wi-fi)
