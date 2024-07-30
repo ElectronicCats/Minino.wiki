@@ -101,6 +101,10 @@ Compatible with CatSniffer's [**PyCatSniffer**](https://github.com/ElectronicCat
     <td>ESP32-C6</td>
     <td colspan="3">512KB HP SRAM </td>
   </tr>
+ <tr>
+    <td>External microSD card</td>
+    <td colspan="3">Up to 2TB </td>
+  </tr>
   <tr>
     <td colspan="4"><b>Dimensions</b></td>
   </tr>
