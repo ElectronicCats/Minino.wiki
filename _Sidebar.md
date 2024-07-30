@@ -24,6 +24,7 @@
   * [Wi-Fi](https://github.com/ElectronicCats/Minino/wiki/4.-Examples#wi-fi)
   * [Bluetooth](https://github.com/ElectronicCats/Minino/wiki/4.-Examples#bluetooth)
   * [Zigbee](https://github.com/ElectronicCats/Minino/wiki/4.-Examples#zigbee)
+  * [Thread](https://github.com/ElectronicCats/Minino/wiki/4.-Examples#thread)
   * [Matter](https://github.com/ElectronicCats/Minino/wiki/4.-Examples#matter)
   * [GPS](https://github.com/ElectronicCats/Minino/wiki/4.-Examples#gps)
 
