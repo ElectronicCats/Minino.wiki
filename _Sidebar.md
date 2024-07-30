@@ -15,8 +15,8 @@
   * [GPS](https://github.com/ElectronicCats/Minino/wiki/1.-Understanding-Minino#gps)
   
 # [**Get Started**](https://github.com/ElectronicCats/Minino/wiki/2.-Get-Started) 
+ * [Bootloader Mode](https://github.com/ElectronicCats/Minino/wiki/2.-Get-Started#bootloader-mode)
   * [How to update Minino firmware](https://github.com/ElectronicCats/Minino/wiki/2.-Get-Started#how-to-update-minino-firmware)
-  * [Bootloader Mode](https://github.com/ElectronicCats/Minino/wiki/2.-Get-Started#bootloader-mode)
     * [Manual update](https://github.com/ElectronicCats/Minino/wiki/2.-Get-Started#manual-update)
     * [Over The Air (OTA) update](https://github.com/ElectronicCats/Minino/wiki/2.-Get-Started#over-the-air-ota-update)
 
