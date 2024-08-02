@@ -13,6 +13,7 @@
     * [Bootloader mode](https://github.com/ElectronicCats/Minino/wiki/1.-Understanding-Minino#bootloader-mode)
   * [ESP32-C6](https://github.com/ElectronicCats/Minino/wiki/1.-Understanding-Minino#esp32-c6) 
   * [GPS](https://github.com/ElectronicCats/Minino/wiki/1.-Understanding-Minino#gps)
+  * [File Manager](https://github.com/ElectronicCats/Minino/wiki/1.-Understanding-Minino#file-manager)
   
 # [**Get Started**](https://github.com/ElectronicCats/Minino/wiki/2.-Get-Started) 
  * [Bootloader Mode](https://github.com/ElectronicCats/Minino/wiki/2.-Get-Started#bootloader-mode)
