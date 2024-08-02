@@ -99,7 +99,7 @@ Compatible with CatSniffer's [**PyCatSniffer**](https://github.com/ElectronicCat
   </tr>
   <tr>
     <td>ESP32-C6</td>
-    <td colspan="3">512KB HP SRAM </td>
+    <td colspan="3">8MB </td>
   </tr>
  <tr>
     <td>External microSD card</td>
