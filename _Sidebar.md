@@ -36,7 +36,7 @@
     * [Broadcast](https://github.com/ElectronicCats/Minino/wiki/4.-Examples#thread)
   * [**Matter**](https://github.com/ElectronicCats/Minino/wiki/4.-Examples#matter)
   * [**GPS**](https://github.com/ElectronicCats/Minino/wiki/4.-Examples#gps)
-    * [Wardrive](https://github.com/ElectronicCats/Minino/wiki/4.-Examples#wardrive)
+    * [Wardriving](https://github.com/ElectronicCats/Minino/wiki/4.-Examples#wardrive)
     * [Date & Time](https://github.com/ElectronicCats/Minino/wiki/4.-Examples#date-and-time)
     * [Location](https://github.com/ElectronicCats/Minino/wiki/4.-Examples#location)
     * [Speed](https://github.com/ElectronicCats/Minino/wiki/4.-Examples#speed)
