@@ -22,7 +22,7 @@
     * [Over The Air (OTA) update](https://github.com/ElectronicCats/Minino/wiki/2.-Get-Started#over-the-air-ota-update)
     * [ESP Tool Web](https://github.com/ElectronicCats/Minino/wiki/2.-Get-Started#esp-tool-web-update)
 
-# [**Applications**](https://github.com/ElectronicCats/Minino/wiki/4.-Examples) 
+# [**Applications**](https://github.com/ElectronicCats/Minino/wiki/4.-Applications) 
   * [**Wi-Fi**](https://github.com/ElectronicCats/Minino/wiki/4.-Applications#wi-fi)
     * [Analyzer](https://github.com/ElectronicCats/Minino/wiki/4.-Applications#analyzer)
     * [Deauth](https://github.com/ElectronicCats/Minino/wiki/4.-Applications#deauth)
