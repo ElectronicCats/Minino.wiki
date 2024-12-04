@@ -45,3 +45,4 @@
   * [Minino is not turning ON](https://github.com/ElectronicCats/Minino/wiki/5.-FAQs#minino-is-not-turning-on)
   * [OTA update problems](https://github.com/ElectronicCats/Minino/wiki/5.-FAQs#ota-update-problems-)
   * [What microSD card can I use?](https://github.com/ElectronicCats/Minino/wiki/5.-FAQs#ota-update-problems-)
+  * [Minino is restarting or crashing after running an app](https://github.com/ElectronicCats/Minino/wiki/5.-FAQs#minino-is-restartingcrashing-after-running-an-app-)
