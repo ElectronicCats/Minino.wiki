@@ -24,7 +24,7 @@ Compatible with CatSniffer's [**PyCatSniffer**](https://github.com/ElectronicCat
 ## Technical Specifications
 
 >[!IMPORTANT]
-> The microcontroller on this board runs at 3.3V, which means that you must never apply more than 3.3V to its Digital and Analog pins.
+> The microcontroller on this board runs at 3.3V, which means that you must never apply more than 3.3V to its Digital and Analog pins. **Powering Minino with lower voltage levels may result in unexpected restarts or crashes, [visit the FAQs for more information](https://github.com/ElectronicCats/Minino/wiki/5.-FAQs#minino-is-restartingcrashing-after-running-an-app-).**
 
 <table><thead>
   <tr>
