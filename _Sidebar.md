@@ -44,6 +44,7 @@
     * [Location](https://github.com/ElectronicCats/Minino/wiki/4.-Applications#location)
     * [Speed](https://github.com/ElectronicCats/Minino/wiki/4.-Applications#speed)
 * [**File Manager**](https://github.com/ElectronicCats/Minino/wiki/4.-Applications#file-manager)
+    * [Speed](https://github.com/ElectronicCats/Minino/wiki/4.-Applications#speed)
 * [**Analysis of .pcap files**](https://github.com/ElectronicCats/Minino/wiki/4.-Applications#analysis-of-pcap-files-with-minino)
 
 # [**FAQs**](https://github.com/ElectronicCats/Minino/wiki/5.-FAQs)
