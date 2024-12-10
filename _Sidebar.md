@@ -30,6 +30,8 @@
   * [**Bluetooth**](https://github.com/ElectronicCats/Minino/wiki/4.-Applications#bluetooth)
     * [Trackers scan](https://github.com/ElectronicCats/Minino/wiki/4.-Applications#trackers-scan)
     * [SPAM](https://github.com/ElectronicCats/Minino/wiki/4.-Applications#spam)
+    * [HID](https://github.com/ElectronicCats/Minino/wiki/4.-Applications#hid)
+    * [ADV Scanner](https://github.com/ElectronicCats/Minino/wiki/4.-Applications#adv-scanner)
   * [**Zigbee**](https://github.com/ElectronicCats/Minino/wiki/4.-Applications#zigbee)
     * [Spoofing](https://github.com/ElectronicCats/Minino/wiki/4.-Applications#spoofing)
     * [Sniffer](https://github.com/ElectronicCats/Minino/wiki/4.-Applications#sniffer)
@@ -41,6 +43,7 @@
     * [Date & Time](https://github.com/ElectronicCats/Minino/wiki/4.-Applications#date-and-time)
     * [Location](https://github.com/ElectronicCats/Minino/wiki/4.-Applications#location)
     * [Speed](https://github.com/ElectronicCats/Minino/wiki/4.-Applications#speed)
+* [**File Manager**](https://github.com/ElectronicCats/Minino/wiki/4.-Applications#file-manager)
 
 # [**FAQs**](https://github.com/ElectronicCats/Minino/wiki/5.-FAQs)
   * [Minino is not turning ON](https://github.com/ElectronicCats/Minino/wiki/5.-FAQs#minino-is-not-turning-on)
