@@ -42,7 +42,7 @@
       * [Broadcast](https://github.com/ElectronicCats/Minino/wiki/4.-Applications#broadcast)
       * [Sniffer](https://github.com/ElectronicCats/Minino/wiki/4.-Applications#sniffer-1)
     * [**GPS**](https://github.com/ElectronicCats/Minino/wiki/4.-Applications#gps)
-      * [Wardriving (WiFi APs, Thread & Zigbee)](https://github.com/ElectronicCats/Minino/wiki/4.-Applications#wardrive)
+      * [Wardriving (WiFi APs, Thread & Zigbee)](https://github.com/ElectronicCats/Minino/wiki/4.-Applications#wardriving)
       * [Date & Time](https://github.com/ElectronicCats/Minino/wiki/4.-Applications#date-and-time)
       * [Location](https://github.com/ElectronicCats/Minino/wiki/4.-Applications#location)
       * [Speed](https://github.com/ElectronicCats/Minino/wiki/4.-Applications#speed)
