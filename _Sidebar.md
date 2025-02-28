@@ -14,6 +14,10 @@
   * [ESP32-C6](https://github.com/ElectronicCats/Minino/wiki/1.-Understanding-Minino#esp32-c6) 
   * [GPS](https://github.com/ElectronicCats/Minino/wiki/1.-Understanding-Minino#gps)
   * [Minino Console](https://github.com/ElectronicCats/Minino/wiki/1.-Understanding-Minino#minino-console)
+    * [Wi-Fi](https://github.com/ElectronicCats/Minino/wiki/1.-Understanding-Minino#wi-fi-1)
+    * [SPAM](https://github.com/ElectronicCats/Minino/wiki/1.-Understanding-Minino#spam)
+    * [Minino information](https://github.com/ElectronicCats/Minino/wiki/1.-Understanding-Minino#minino)
+    * [GPIO](https://github.com/ElectronicCats/Minino/wiki/1.-Understanding-Minino#gpio)
   
 # [**Get Started**](https://github.com/ElectronicCats/Minino/wiki/2.-Get-Started) 
  * [Bootloader Mode](https://github.com/ElectronicCats/Minino/wiki/2.-Get-Started#bootloader-mode)
@@ -48,6 +52,7 @@
       * [Speed](https://github.com/ElectronicCats/Minino/wiki/4.-Applications#speed)
     * [**GPIO**](https://github.com/ElectronicCats/Minino/wiki/4.-Applications#gpio)
       * [I2C Scanner](https://github.com/ElectronicCats/Minino/wiki/4.-Applications#i2c-scanner)
+      * [UART bridge](https://github.com/ElectronicCats/Minino/wiki/4.-Applications#uart-bridge)
    * [**File Manager**](https://github.com/ElectronicCats/Minino/wiki/4.-Applications#file-manager)
       * [Local](https://github.com/ElectronicCats/Minino/wiki/4.-Applications#local)
       * [Web](https://github.com/ElectronicCats/Minino/wiki/4.-Applications#web)
