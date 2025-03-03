@@ -57,7 +57,7 @@
    * [**File Manager**](https://github.com/ElectronicCats/Minino/wiki/4.-Applications#file-manager)
       * [Local](https://github.com/ElectronicCats/Minino/wiki/4.-Applications#local)
       * [Web](https://github.com/ElectronicCats/Minino/wiki/4.-Applications#web)
- * [**Analysis of .pcap files**](https://github.com/ElectronicCats/Minino/wiki/4.-Applications#analysis-of-pcap-files-with-minino)
+ * [**Easy Minino - Analysis of .pcap files**](https://github.com/ElectronicCats/Minino/wiki/4.-Applications#easy-minimo---analysis-of-pcap-files)
 
 # [**FAQs**](https://github.com/ElectronicCats/Minino/wiki/5.-FAQs)
   * [Minino is not turning ON](https://github.com/ElectronicCats/Minino/wiki/5.-FAQs#minino-is-not-turning-on)
