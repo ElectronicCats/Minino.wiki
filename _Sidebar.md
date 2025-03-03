@@ -32,6 +32,7 @@
     * [Wi-Fi](https://github.com/ElectronicCats/Minino/wiki/4.-Applications#wi-fi)
       * [Analyzer](https://github.com/ElectronicCats/Minino/wiki/4.-Applications#analyzer)
       * [Deauth](https://github.com/ElectronicCats/Minino/wiki/4.-Applications#deauth)
+      * [Deauth Scan](https://github.com/ElectronicCats/Minino/wiki/4.-Applications#deauth-scan)
       * [DOS](https://github.com/ElectronicCats/Minino/wiki/4.-Applications#dos)
       * [SSID Spammer](https://github.com/ElectronicCats/Minino/wiki/4.-Applications#ssid-spammer)
     * [**Bluetooth**](https://github.com/ElectronicCats/Minino/wiki/4.-Applications#bluetooth)
