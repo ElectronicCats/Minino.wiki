@@ -23,9 +23,8 @@
   
 ***
 
-# [**Get Started**](https://github.com/ElectronicCats/Minino/wiki/2.-Get-Started) 
+# [**How to update Minino**](https://github.com/ElectronicCats/Minino/wiki/2.-How-to-update-Minino) 
  * [**Bootloader Mode**](https://github.com/ElectronicCats/Minino/wiki/2.-Get-Started#bootloader-mode)
-  * [**How to update Minino firmware**](https://github.com/ElectronicCats/Minino/wiki/2.-Get-Started#how-to-update-minino-firmware)
     * [ESP Tool Web](https://github.com/ElectronicCats/Minino/wiki/2.-Get-Started#esp-tool-web-update)
     * [Using the console](https://github.com/ElectronicCats/Minino/wiki/2.-Get-Started#using-the-console)
     * [Over The Air (OTA) update](https://github.com/ElectronicCats/Minino/wiki/2.-Get-Started#over-the-air-ota-update)
