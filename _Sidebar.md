@@ -3,33 +3,41 @@
 </p>
 
 # [**Minino**](https://github.com/ElectronicCats/Minino/wiki)
-  * [Features](https://github.com/ElectronicCats/Minino/wiki#features) 
-  * [Technical Specifications](https://github.com/ElectronicCats/Minino/wiki#technical-specifications)
-  * [Downloadable resources](https://github.com/ElectronicCats/Minino/wiki#downloadable-resources)
+  * [**Features**](https://github.com/ElectronicCats/Minino/wiki#features) 
+  * [**Technical Specifications**](https://github.com/ElectronicCats/Minino/wiki#technical-specifications)
+  * [**Downloadable resources**](https://github.com/ElectronicCats/Minino/wiki#downloadable-resources)
+
+***
 
 # [**Understanding Minino**](https://github.com/ElectronicCats/Minino/wiki/1.-Understanding-Minino)
-  * [Minino Overview](https://github.com/ElectronicCats/Minino/wiki/1.-Understanding-Minino#minino-overview)
+  * [**Minino Overview**](https://github.com/ElectronicCats/Minino/wiki/1.-Understanding-Minino#minino-overview)
     * [Turning ON Minino](https://github.com/ElectronicCats/Minino/wiki/1.-Understanding-Minino#turning-on-minino)
     * [Bootloader mode](https://github.com/ElectronicCats/Minino/wiki/1.-Understanding-Minino#bootloader-mode)
-  * [ESP32-C6](https://github.com/ElectronicCats/Minino/wiki/1.-Understanding-Minino#esp32-c6) 
-  * [GPS](https://github.com/ElectronicCats/Minino/wiki/1.-Understanding-Minino#gps)
-  * [Minino Console](https://github.com/ElectronicCats/Minino/wiki/1.-Understanding-Minino#minino-console)
+  * [**ESP32-C6**](https://github.com/ElectronicCats/Minino/wiki/1.-Understanding-Minino#esp32-c6) 
+  * [**GPS**](https://github.com/ElectronicCats/Minino/wiki/1.-Understanding-Minino#gps)
+  * [**Minino Console**](https://github.com/ElectronicCats/Minino/wiki/1.-Understanding-Minino#minino-console)
     * [Wi-Fi](https://github.com/ElectronicCats/Minino/wiki/1.-Understanding-Minino#wi-fi-1)
     * [SPAM](https://github.com/ElectronicCats/Minino/wiki/1.-Understanding-Minino#spam)
     * [Minino information](https://github.com/ElectronicCats/Minino/wiki/1.-Understanding-Minino#minino)
     * [GPIO](https://github.com/ElectronicCats/Minino/wiki/1.-Understanding-Minino#gpio)
   
+***
+
 # [**Get Started**](https://github.com/ElectronicCats/Minino/wiki/2.-Get-Started) 
- * [Bootloader Mode](https://github.com/ElectronicCats/Minino/wiki/2.-Get-Started#bootloader-mode)
-  * [How to update Minino firmware](https://github.com/ElectronicCats/Minino/wiki/2.-Get-Started#how-to-update-minino-firmware)
+ * [**Bootloader Mode**](https://github.com/ElectronicCats/Minino/wiki/2.-Get-Started#bootloader-mode)
+  * [**How to update Minino firmware**](https://github.com/ElectronicCats/Minino/wiki/2.-Get-Started#how-to-update-minino-firmware)
+    * [ESP Tool Web](https://github.com/ElectronicCats/Minino/wiki/2.-Get-Started#esp-tool-web-update)
     * [Using the console](https://github.com/ElectronicCats/Minino/wiki/2.-Get-Started#using-the-console)
     * [Over The Air (OTA) update](https://github.com/ElectronicCats/Minino/wiki/2.-Get-Started#over-the-air-ota-update)
-    * [ESP Tool Web](https://github.com/ElectronicCats/Minino/wiki/2.-Get-Started#esp-tool-web-update)
+
+***
 
 # [**Applications**](https://github.com/ElectronicCats/Minino/wiki/4.-Applications) 
   * [**Settings**](https://github.com/ElectronicCats/Minino/wiki/4.-Applications#settings)
+    * [Display](https://github.com/ElectronicCats/Minino/wiki/4.-Applications#display)
+    * [System](https://github.com/ElectronicCats/Minino/wiki/4.-Applications#system)
   * [**Apps**](https://github.com/ElectronicCats/Minino/wiki/4.-Applications#applications)
-    * [Wi-Fi](https://github.com/ElectronicCats/Minino/wiki/4.-Applications#wi-fi)
+    * [**Wi-Fi**](https://github.com/ElectronicCats/Minino/wiki/4.-Applications#wi-fi)
       * [Analyzer](https://github.com/ElectronicCats/Minino/wiki/4.-Applications#analyzer)
       * [Deauth](https://github.com/ElectronicCats/Minino/wiki/4.-Applications#deauth)
       * [Deauth Scan](https://github.com/ElectronicCats/Minino/wiki/4.-Applications#deauth-scan)
@@ -59,9 +67,11 @@
       * [Web](https://github.com/ElectronicCats/Minino/wiki/4.-Applications#web)
  * [**Easy Minino - Analysis of .pcap files**](https://github.com/ElectronicCats/Minino/wiki/4.-Applications#easy-minimo---analysis-of-pcap-files)
 
+***
+
 # [**FAQs**](https://github.com/ElectronicCats/Minino/wiki/5.-FAQs)
-  * [Minino is not turning ON](https://github.com/ElectronicCats/Minino/wiki/5.-FAQs#minino-is-not-turning-on)
-  * [OTA update problems](https://github.com/ElectronicCats/Minino/wiki/5.-FAQs#ota-update-problems-)
-  * [What microSD card can I use?](https://github.com/ElectronicCats/Minino/wiki/5.-FAQs#ota-update-problems-)
-  * [Minino is restarting or crashing after running an app](https://github.com/ElectronicCats/Minino/wiki/5.-FAQs#minino-is-restartingcrashing-after-running-an-app-)
-  * [Firmware not working on my Minino](https://github.com/ElectronicCats/Minino/wiki/5.-FAQs#i-tried-to-build-the-firmware-from-this-repository-and-it-doesnt-work-on-my-minino)
+  * [**Minino is not turning ON**](https://github.com/ElectronicCats/Minino/wiki/5.-FAQs#minino-is-not-turning-on)
+  * [**OTA update problems**](https://github.com/ElectronicCats/Minino/wiki/5.-FAQs#ota-update-problems-)
+  * [**What microSD card can I use?**](https://github.com/ElectronicCats/Minino/wiki/5.-FAQs#ota-update-problems-)
+  * [**Minino is restarting or crashing after running an app**](https://github.com/ElectronicCats/Minino/wiki/5.-FAQs#minino-is-restartingcrashing-after-running-an-app-)
+  * [**I want to create my own Minino's firmware**](https://github.com/ElectronicCats/Minino/wiki/5.-FAQs#i-want-to-create-my-own-mininos-firmware-)
