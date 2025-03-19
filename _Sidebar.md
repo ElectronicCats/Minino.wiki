@@ -19,6 +19,7 @@
     * [SPAM](https://github.com/ElectronicCats/Minino/wiki/1.-Understanding-Minino#spam)
     * [Minino information](https://github.com/ElectronicCats/Minino/wiki/1.-Understanding-Minino#minino)
     * [GPIO](https://github.com/ElectronicCats/Minino/wiki/1.-Understanding-Minino#gpio)
+    * [Drone ID](https://github.com/ElectronicCats/Minino/wiki/1.-Understanding-Minino#drone-id)
   
 ***
 
@@ -41,6 +42,7 @@
       * [Deauth Scan](https://github.com/ElectronicCats/Minino/wiki/4.-Applications#deauth-scan)
       * [DOS](https://github.com/ElectronicCats/Minino/wiki/4.-Applications#dos)
       * [SSID Spammer](https://github.com/ElectronicCats/Minino/wiki/4.-Applications#ssid-spammer)
+      * [Drone ID](https://github.com/ElectronicCats/Minino/wiki/4.-Applications#drone-id)
     * [**Bluetooth**](https://github.com/ElectronicCats/Minino/wiki/4.-Applications#bluetooth)
       * [Trackers scan](https://github.com/ElectronicCats/Minino/wiki/4.-Applications#trackers-scan)
       * [SPAM](https://github.com/ElectronicCats/Minino/wiki/4.-Applications#spam)
