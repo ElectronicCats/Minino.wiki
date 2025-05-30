@@ -31,11 +31,11 @@
 
 ***
 
-# [**Applications**](https://github.com/ElectronicCats/Minino/wiki/4.-Applications) 
+# [**Features**](https://github.com/ElectronicCats/Minino/wiki/4.-Applications) 
   * [**Settings**](https://github.com/ElectronicCats/Minino/wiki/4.-Applications#settings)
     * [Display](https://github.com/ElectronicCats/Minino/wiki/4.-Applications#display)
     * [System](https://github.com/ElectronicCats/Minino/wiki/4.-Applications#system)
-  * [**Apps**](https://github.com/ElectronicCats/Minino/wiki/4.-Applications#applications)
+  * [**Applications**](https://github.com/ElectronicCats/Minino/wiki/4.-Applications#applications)
     * [**Wi-Fi**](https://github.com/ElectronicCats/Minino/wiki/4.-Applications#wi-fi)
       * [Analyzer](https://github.com/ElectronicCats/Minino/wiki/4.-Applications#analyzer)
       * [Deauth](https://github.com/ElectronicCats/Minino/wiki/4.-Applications#deauth)
@@ -62,7 +62,7 @@
     * [**GPIO**](https://github.com/ElectronicCats/Minino/wiki/4.-Applications#gpio)
       * [I2C Scanner](https://github.com/ElectronicCats/Minino/wiki/4.-Applications#i2c-scanner)
       * [UART bridge](https://github.com/ElectronicCats/Minino/wiki/4.-Applications#uart-bridge)
-   * [**File Manager**](https://github.com/ElectronicCats/Minino/wiki/4.-Applications#file-manager)
+    * [**File Manager**](https://github.com/ElectronicCats/Minino/wiki/4.-Applications#file-manager)
       * [Local](https://github.com/ElectronicCats/Minino/wiki/4.-Applications#local)
       * [Web](https://github.com/ElectronicCats/Minino/wiki/4.-Applications#web)
  * [**Easy Minino - Analysis of .pcap files**](https://github.com/ElectronicCats/Minino/wiki/4.-Applications#easy-minimo---analysis-of-pcap-files)
