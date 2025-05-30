@@ -66,6 +66,7 @@
       * [Local](https://github.com/ElectronicCats/Minino/wiki/4.-Applications#local)
       * [Web](https://github.com/ElectronicCats/Minino/wiki/4.-Applications#web)
  * [**Easy Minino - Analysis of .pcap files**](https://github.com/ElectronicCats/Minino/wiki/4.-Applications#easy-minimo---analysis-of-pcap-files)
+ * [**pycatsniffer and Wireshark for Minino**](https://github.com/ElectronicCats/Minino/wiki/4.-Applications#pycatsniffer-and-wireshark-for-minino)
 
 ***
 
