@@ -65,8 +65,7 @@
     * [**File Manager**](https://github.com/ElectronicCats/Minino/wiki/4.-Features#file-manager)
       * [Local](https://github.com/ElectronicCats/Minino/wiki/4.-Features#local)
       * [Web](https://github.com/ElectronicCats/Minino/wiki/4.-Features#web)
- * [**Easy Minino - Analysis of .pcap files**](https://github.com/ElectronicCats/Minino/wiki/4.-Features#easy-minimo---analysis-of-pcap-files)
- * [**pycatsniffer and Wireshark for Minino**](https://github.com/ElectronicCats/Minino/wiki/4.-Features#pycatsniffer-and-wireshark-for-minino)
+ * [**Easy Minino - Analysis of .pcap files**](https://github.com/ElectronicCats/Minino/wiki/4.-Features#easy-minino---analysis-of-pcap-files)
 
 ***
 
