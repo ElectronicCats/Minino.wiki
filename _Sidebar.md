@@ -66,6 +66,7 @@
       * [Local](https://github.com/ElectronicCats/Minino/wiki/4.-Features#local)
       * [Web](https://github.com/ElectronicCats/Minino/wiki/4.-Features#web)
  * [**Easy Minino - Analysis of .pcap files**](https://github.com/ElectronicCats/Minino/wiki/4.-Features#easy-minino---analysis-of-pcap-files)
+ * [**Capturing BLE, Zigbee, and Thread Packets Using Minino + PyCatSniffer + Wireshark**](https://github.com/ElectronicCats/Minino/wiki/4.-Features/#capturing-ble-zigbee-and-thread-packets-using-minino--pycatsniffer--wireshark)
 
 ***
 
