@@ -39,6 +39,7 @@
   * [**Applications**](https://github.com/ElectronicCats/Minino/wiki/4.-Features#applications)
     * [**Wi-Fi**](https://github.com/ElectronicCats/Minino/wiki/4.-Features#wi-fi)
       * [Analyzer](https://github.com/ElectronicCats/Minino/wiki/4.-Features#analyzer)
+      * [Captive](https://github.com/ElectronicCats/Minino/wiki/4.-Features#captive)
       * [Deauth](https://github.com/ElectronicCats/Minino/wiki/4.-Features#deauth)
       * [Deauth Scan](https://github.com/ElectronicCats/Minino/wiki/4.-Features#deauth-scan)
       * [DOS](https://github.com/ElectronicCats/Minino/wiki/4.-Features#dos)
