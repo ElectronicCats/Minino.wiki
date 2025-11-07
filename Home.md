@@ -11,20 +11,21 @@
 </p>
 
 ## Features
-Minino features different modules that can take advantage of them to perform security analysis and audit workflows. Additionally, you can use their I2C, UART, and digital pins to retrieve data from any other external modules. 
-
 Minino is an outstanding tool where you can visualize and navigate through the menus with the buttons on the board. Additionally, Minino is portable, and there is no need to be connected through USB to work (it can be powered by 3xAAA batteries).
 
-Minino's features utilize the ESP32 and the GPS module's (ATGM336H) capabilities for network security testing to identify and address vulnerabilities, especially on Wi-Fi networks.
+Minino features utilize the ESP32 and the GPS module's (ATGM336H) capabilities for network security testing to identify and address vulnerabilities, especially on Wi-Fi networks. Additionally, you can use their [I2C](https://en.wikipedia.org/wiki/I2C#:~:text=I2C%20), [UART](https://es.wikipedia.org/wiki/Universal_Asynchronous_Receiver-Transmitter), and digital pins to retrieve data from any other external modules. 
 
 Minino has a preloaded firmware that includes the features described in this wiki. However, you can build your own firmware using the [ESP-IDF](https://docs.espressif.com/projects/esp-idf/en/latest/esp32/get-started/index.html) framework.
 
-Compatible with CatSniffer's [**PyCatSniffer**](https://github.com/ElectronicCats/CatSniffer/wiki/06.-Supported-Software#pycatsniffer-tool) and Wireshark, reading the sniffed data is easier than ever.
+Compatible with CatSniffer's [**PyCatSniffer**](https://github.com/ElectronicCats/CatSniffer/wiki/06.-Supported-Software#pycatsniffer-tool) and [Wireshark](https://www.wireshark.org/), reading the sniffed data is easier than ever.
 
 ## Technical Specifications
 
 >[!IMPORTANT]
-> The microcontroller on this board runs at 3.3V, which means that you must never apply more than 3.3V to its Digital and Analog pins. **Powering Minino with lower voltage levels may result in unexpected restarts or crashes, [visit the FAQs for more information](https://github.com/ElectronicCats/Minino/wiki/5.-FAQs#minino-is-restartingcrashing-after-running-an-app-).**
+> The microcontroller on this board runs at 3.3V, which means that you must never apply more than 3.3V to its Digital and Analog pins. 
+
+>[!Note]
+>Powering Minino with lower voltage levels may result in unexpected restarts or crashes, [visit the FAQs for more information](https://github.com/ElectronicCats/Minino/wiki/5.-FAQs#minino-is-restartingcrashing-after-running-an-app-).
 
 <table><thead>
   <tr>
@@ -120,8 +121,11 @@ Compatible with CatSniffer's [**PyCatSniffer**](https://github.com/ElectronicCat
 
 ## Downloadable resources
 
-<table><thead>
-  <tr>
-    <td><a href="https://github.com/ElectronicCats/Minino/tree/main/hardware"><b>CAD Files</b></a></td>
-  </tr></thead>
+<table>
+  <thead>
+    <tr>
+      <td style="padding-right: 20px;"><a href="https://github.com/ElectronicCats/Minino/tree/main/hardware"><b>CAD Files</b></a></td>
+      <td><a href="https://github.com/ElectronicCats/Minino/tree/main/case"><b>3D Case Files</b></a></td>
+    </tr>
+  </thead>
 </table>
