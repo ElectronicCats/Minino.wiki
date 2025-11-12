@@ -32,8 +32,20 @@
 
 ***
 
-# [**Features**](https://github.com/ElectronicCats/Minino/wiki/4.-Set-up-your-Minino) 
-  
+# [**Set up your Minino**](https://github.com/ElectronicCats/Minino/wiki/4.-Set-up-your-Minino)
+  * [**First steps**](https://github.com/ElectronicCats/Minino/wiki/4.-Set-up-your-Minino#first-steps)
+  * [**Settings**](https://github.com/ElectronicCats/Minino/wiki/4.-Set-up-your-Minino#settings)
+
+***
+
+# Apps
+  * [**WiFi**](https://github.com/ElectronicCats/Minino/wiki/4.1-WiFi)
+  * [**Bluetooth**](https://github.com/ElectronicCats/Minino/wiki/4.2-Bluetooth)
+  * [**Zigbee & Thread**](https://github.com/ElectronicCats/Minino/wiki/4.3-Zigbee-&-Thread)
+  * [**GPS**](https://github.com/ElectronicCats/Minino/wiki/4.4-GPS)
+  * [**GPIO**](https://github.com/ElectronicCats/Minino/wiki/4.5-GPIOs)
+  * [**File Manager**](https://github.com/ElectronicCats/Minino/wiki/4.6-File-Manager)
+  * [**Other tools**](https://github.com/ElectronicCats/Minino/wiki/4.7-Other-tools)
 
 ***
 
