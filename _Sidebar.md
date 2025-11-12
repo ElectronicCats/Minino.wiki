@@ -40,6 +40,15 @@
 
 # Apps
   * [**WiFi**](https://github.com/ElectronicCats/Minino/wiki/4.1-WiFi)
+    * [Analyzer](https://github.com/ElectronicCats/Minino/wiki/4.1-WiFi#analyzer)
+    * [Captive portal](https://github.com/ElectronicCats/Minino/wiki/4.1-WiFi#analyzer)
+    * [Deauth](https://github.com/ElectronicCats/Minino/wiki/4.1-WiFi#deauth)
+    * [Deauth Scan](https://github.com/ElectronicCats/Minino/wiki/4.1-WiFi#deauth-scan)
+    * [DoS](https://github.com/ElectronicCats/Minino/wiki/4.1-WiFi#dos)
+    * [SSID Spammer](https://github.com/ElectronicCats/Minino/wiki/4.1-WiFi#ssid-spammer)
+    * []()
+    * []()
+    * []()
   * [**Bluetooth**](https://github.com/ElectronicCats/Minino/wiki/4.2-Bluetooth)
   * [**Zigbee & Thread**](https://github.com/ElectronicCats/Minino/wiki/4.3-Zigbee-&-Thread)
   * [**GPS**](https://github.com/ElectronicCats/Minino/wiki/4.4-GPS)
