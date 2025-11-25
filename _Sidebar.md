@@ -2,6 +2,8 @@
  <img src="https://github.com/ElectronicCats/Minino/assets/107638696/92ab52b8-4a84-4863-a08e-f6666fc1476d" width=80%>
 </p>
 
+***
+
 # [**Minino**](https://github.com/ElectronicCats/Minino/wiki)
   * [**Features**](https://github.com/ElectronicCats/Minino/wiki#features) 
   * [**Technical Specifications**](https://github.com/ElectronicCats/Minino/wiki#technical-specifications)
