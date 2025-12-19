@@ -78,7 +78,7 @@
 
 # [**FAQs**](https://github.com/ElectronicCats/Minino/wiki/5.-FAQs)
   * [**Minino is not turning ON**](https://github.com/ElectronicCats/Minino/wiki/5.-FAQs#minino-is-not-turning-on)
-  * [**OTA update problems**](https://github.com/ElectronicCats/Minino/wiki/5.-FAQs#ota-update-problems-)
+  * [**My Minino ain't catching up the GPS signal 📡**](https://github.com/ElectronicCats/Minino/wiki/5.-FAQs#my-minino-aint-catching-up-the-gps-signal-)
   * [**What microSD card can I use?**](https://github.com/ElectronicCats/Minino/wiki/5.-FAQs#ota-update-problems-)
   * [**Minino is restarting or crashing after running an app**](https://github.com/ElectronicCats/Minino/wiki/5.-FAQs#minino-is-restartingcrashing-after-running-an-app-)
   * [**I want to create my own Minino's firmware**](https://github.com/ElectronicCats/Minino/wiki/5.-FAQs#i-want-to-create-my-own-mininos-firmware-)
