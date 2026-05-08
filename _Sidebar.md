@@ -70,9 +70,16 @@
   * [**File Manager**](https://github.com/ElectronicCats/Minino/wiki/4.6-File-Manager)
     * [Local](https://github.com/ElectronicCats/Minino/wiki/4.6-File-Manager#local)
     * [Web](https://github.com/ElectronicCats/Minino/wiki/4.6-File-Manager#web)
+---
+
   * [**Other tools**](https://github.com/ElectronicCats/Minino/wiki/4.7-Other-tools)
     * [Easy Minino - Analysis of `.pcap` files](https://github.com/ElectronicCats/Minino/wiki/4.7-Other-tools#easy-minino---analysis-of-pcap-files)
     * [Capturing BLE, Zigbee, and Thread Packets Using Minino + PyCatSniffer + Wireshark](https://github.com/ElectronicCats/Minino/wiki/4.7-Other-tools#capturing-ble-zigbee-and-thread-packets-using-minino--pycatsniffer--wireshark)
+    * [**WiFi Spectrum Suite**](https://github.com/ElectronicCats/Minino/wiki/4.9-WiFi-Spectrum-Suite)
+      * [Main Features](https://github.com/ElectronicCats/Minino/wiki/4.9-WiFi-Spectrum-Suite#main-features)
+      * [Installation](https://github.com/ElectronicCats/Minino/wiki/4.9-WiFi-Spectrum-Suite#installation)
+      * [Usage](https://github.com/ElectronicCats/Minino/wiki/4.9-WiFi-Spectrum-Suite#usage)
+      * [Minino + WiFi Spectrum Suite Workflow](https://github.com/ElectronicCats/Minino/wiki/4.9-WiFi-Spectrum-Suite#minino--wifi-spectrum-suite-workflow)
 
 ***
 
